@@ -6,3 +6,9 @@ SynCod is also provided with a Chat, which is useful to coordinate and discuss t
 
 The Graphical User Interface is really simple. However, for those who want to have a better grasp on the functionalities of SynCod, we have written a proper Wiki to help everyone who is interested in our work.
 
+
+Table of Contents:
+*SynCod's Concepts
+*Getting Started
+*Server Side Operations
+*Client Side Operations
