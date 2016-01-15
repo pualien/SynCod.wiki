@@ -4,7 +4,7 @@ Its main feature consists in having multiple users (developers) open the same fi
 
 SynCod is also provided with a Chat, which is useful to coordinate and discuss the work done on a particular file.
 
-The Graphical User Interface is really simple. However, for those who want to have a better grasp on the functionalities of SynCod, we have written a proper Wiki to help everyone who is interested in our work.
+The Graphical User Interface is really simple. However, for those who want to have a better grasp on the functionalities of SynCod, we have written this proper Wiki to help everyone who is interested in our work.
 
 
 ## Table of Contents:
