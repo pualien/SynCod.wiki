@@ -1,5 +1,8 @@
 SynCod uses a Client-Server model: every Client machine needs to connect to the designated Host machine in order for the program to work. You can have multiple Servers running on the same LAN, but every Client instance can connect only to a single server. 
-(image)
+
+
+![Client-Server](http://i.imgur.com/eoytGTL.png)
+
 It is important to note that you can NOT have multiple Servers instances running on the same machine, as the second instance would create a conflict with the first one, as the port (1099) they use to communicate is the same and this is not allowed by Java. On the other hand, it IS possible to run multiple Client Instances on the same machine, which can be connected either to the same or to different Servers.
 When a Client connects to a Server, it will be put on the "Global" chat channel , that is, a channel whose messages can be read by any Client connected to that particular Server.
 The role of the Server is to both receive and send information to the many Clients connected to it. For the sake of the program, however, its most important feature is to choose the Root File Directory (RFD) that will be used by the Clients to fetch and store the files that they edit or create: every Client connected to a Server will be able to fetch files from (and create files in) the very same RFD, which is chosen by the Server. 
