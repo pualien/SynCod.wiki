@@ -14,7 +14,10 @@ The new window on the right is the Chat window. Upon connection, every Client is
 As you've probably noticed already, the window on the left changed a bit. I will list all the new buttons that appeared, along with their functionality:
 
 
-    1. Disconnect: closes the current Client connection to the Server. If the Client was modifying a file and accidently presses this button, all changes since the last save will be lost - UNLESS there were other Clients bound to that file.
+    1. Disconnect: closes the current Client connection to the Server. 
+If the Client was modifying a file and accidently presses this button, 
+all changes since the last save will be lost - UNLESS there were other 
+Clients bound to that file.
 
     2. Open and Bind: used to choose the file to open and to establish a bond with. Once you select the file to bind your Client to, you will join the dedicated Chat Channel for that file. Also, a new button will appear: Close and Unbind.
 
