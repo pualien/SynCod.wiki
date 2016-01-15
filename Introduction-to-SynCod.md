@@ -8,7 +8,7 @@ The Graphical User Interface is really simple. However, for those who want to ha
 
 
 ## Table of Contents:
-### 1. SynCod's Concepts
+[### 1. SynCod's Concepts](https://github.com/pualien/SynCod/wiki/SynCod's-Concepts)
 ### 2. Getting Started
 ### 3. Server Side Operations
 ### 4. Client Side Operations
