@@ -10,10 +10,9 @@ If the values inserted are correct, you should now be able to see the following 
 
 ![client-side connected](http://i.imgur.com/iw3ggYJ.png)
 
-The new window on the right is the Chat window. Upon connection, every Client is put in the Global Chat, which enables all its participants to send "broadcast" messages to all the Clients currently connected to this Server - even those who are not in the Global Chat. 
+The new window on the right is the Chat window. Upon establishing a connection, every Client is put in the Global Chat, which enables all its participants to send "broadcast" messages to all the Clients currently connected to this Server - even those who are not in the Global Chat. 
 
 As you've probably noticed already, the window on the left changed a bit. I will list all the new buttons that appeared, along with their functionality:
-
 
 **Disconnect:** closes the current Client connection to the Server. If the Client was modifying a file and accidently presses this button, all changes since the last save will be lost - UNLESS there were other Clients bonded to that file.
 
@@ -56,11 +55,12 @@ This is an example of the Find function:
 ![client-side find](http://i.imgur.com/pswQqCd.png)
 
 If another user opens (and, thus, binds to) the same file you are working on, you will be notified of it in the Chat window.
+
 This is the perfect opportunity to talk about our Synchronization mechanism: once a user starts typing text in the file, ALL the other users will be prevented from editing the text. They will be given the opportunity to make changes to the code once the "typer" has stopped typing for at least 3 seconds. This is done to prevent messy situations from occurring, and this is the main feature of our software: by ensuring that only a single user can type at a given moment will, hopefully, improve the effectiveness and accuracy of the code, since all the other developers will be "forced" to read the changes made by the writer. 
 
 ![client-side chatworking](http://i.imgur.com/hPOgysr.png)
 
-In any case, once you are done with a particular file, you can press the "Close and Unbind" button to be brought back to the Global Chat. As you can see from the image below, when you are in the global chat your messages will be delivered to all the users connected to your Server, although they are not able to send anything to you directly.
+In any case, once you are done with a particular file, you can press the "Close and Unbind" button to be brought back to the Global Chat. As you can see from the image below, when you are in the Global Chat your new sent messages will be delivered to all the users currently connected to your Server, although will not be able to reply to you directly.
 
 ![client-side end](http://i.imgur.com/I6Ot7Ty.png)
 
