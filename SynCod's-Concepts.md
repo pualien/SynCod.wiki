@@ -3,7 +3,7 @@ You can have multiple Servers running on the same LAN, but every Client instance
 
 ![Client-Server](http://i.imgur.com/eoytGTL.png)
 
-It is important to note that you can NOT have multiple Servers instances running on the same machine, as the second instance would create a conflict with the first one, as the port (1099) they use to communicate is the same and this is not allowed by Java. On the other hand, it IS possible to run multiple Client Instances on the same machine, which can be connected either to the same or to different Servers.
+It is important to note that you can NOT have multiple Servers instances running on the same machine, as the second instance would create a conflict with the first one, since the port (1099) they use to communicate is the same and this is not allowed by Java. On the other hand, it IS possible to run multiple Client Instances on the same machine, which can be connected either to the same or to different Servers.
 
 
 When a Client connects to a Server, it will be put on the "Global" chat channel , that is, a channel whose messages can be read by any Client connected to that particular Server.
