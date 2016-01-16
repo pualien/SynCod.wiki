@@ -15,24 +15,24 @@ The new window on the right is the Chat window. Upon connection, every Client is
 As you've probably noticed already, the window on the left changed a bit. I will list all the new buttons that appeared, along with their functionality:
 
 
-**Disconnect:** closes the current Client connection to the Server. If the Client was modifying a file and accidently presses this button, all changes since the last save will be lost - UNLESS there were other Clients bound to that file.
+**Disconnect:** closes the current Client connection to the Server. If the Client was modifying a file and accidently presses this button, all changes since the last save will be lost - UNLESS there were other Clients bonded to that file.
 
 **Open and Bind:** used to choose the file to open and to establish a bond with. Once you select the file to bind your Client to, you will join the dedicated Chat Channel for that file. Also, a new button will appear: Close and Unbind.
 
 **Hide Chat:** it simply minimizes the Chat window to the task bar.
 
-**Push:** it is used to save the current file. If you are already bound to a file, it will overwrite the file; on the other hand, if you are not bound to anything, you will be prompted to insert a name to save the file as, and you will create a bond with that file. SynCod does not modify the extension of any file, hence you are advised to specify the extension upon saving new files.
+**Push:** it is used to save the current file. If you are already bonded to a file, it will overwrite the file; on the other hand, if you are not bond to anything, you will be prompted to insert a name to save the file as, and you will create a bond with that file. SynCod does not modify the extension of any file, hence you are advised to specify the extension upon saving new files.
 
 **Download Current File:** used to download the currently opened file to your machine. Upon pressing this button, a new window will appear, which enables you to choose the path to save the file to, along with the name you want to save the file as.
 
 **Close and Unbind:** used to close YOUR session with the currently opened file. By doing so, YOUR bond will be voided, and you will be shown an empty text field. You will also be put back to the Global Chat.
-Do note that this will not affect the other Clients (if any) currently bound to the file in any way.
+Do note that this will not affect the other Clients (if any) currently bond to the file in any way.
  
 Anyway, once connected, you can choose to either create a new file (remember that your collaborators will not be able to work on that file unless you save it first) or open an already saved file.
 
 This is what you will see once you establish a bond with a file (the name of the file you are bonded to is shown in both the middle of the Text window and at the top of the Chat window):
 
-![client side - bound](http://i.imgur.com/p89gK4g.png)
+![client side - bonded](http://i.imgur.com/p89gK4g.png)
 
 We strongly advise all users to make use of our "Language" function, which includes a wide variety of programming languages which will hopefully improve your coding experience by highlighting your code properly. You can activate it by clicking on the "Language" menu at the top left of the window and choosing your preferred language:
 
