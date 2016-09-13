@@ -16,7 +16,7 @@ The role of the Server is to both receive and send information to the many Clien
 Each Client instance can only open - and, hence, work on - one File at a time. If you want to work on different files simultaneously, you can easily do so by running multiple Client instances and having them all connect to the same Server (or to different Servers). 
 
 
-When a Client opens a File, it creates a **Bond**. A Bond is, to put it simply, a _pair_ (Client, File) that is temporarily stored on the Server to keep track of the Clients' activities. Clients "bonded" to the same File can communicate with each other in a dedicated chat channel. They will still be able to read the messages pertaining the Global Chat, but their messages will not be shown to anyone who is not bonded to that file.
+When a Client opens a File, it creates a **Bond**. A Bond is, to put it simply, a _pair_ (Client, File) that is temporarily stored on the Server to keep track of the Clients' activities. Clients "bonded" to the same File can communicate with each other in a dedicated chat channel. They will still be able to read the messages pertaining to the Global Chat, but their messages will not be shown to anyone who is not bonded to that file.
 
 
 Lastly, do keep in mind that SynCod currently only works in a Local Area Network (LAN) environment. As such, devices belonging to different Area Networks cannot make use of SynCod services.
