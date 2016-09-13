@@ -13,7 +13,7 @@ The role of the Server is to both receive and send information to the many Clien
 
 ![RFD](http://i.imgur.com/0yh1dy3.png)
 
-Each Client instance can only open - and, hence, work - on one File at a time. If you want to work on different files simultaneously, you can easily do so by running multiple Client instances and having them all connect to the same Server (or to different Servers). 
+Each Client instance can only open - and, hence, work on - one File at a time. If you want to work on different files simultaneously, you can easily do so by running multiple Client instances and having them all connect to the same Server (or to different Servers). 
 
 
 When a Client opens a File, it creates a **Bond**. A Bond is, to put it simply, a couple (Client, File) that is temporarily stored on the Server to keep track of the Clients' activities. Clients "bonded" to the same File can communicate with each other in a dedicated chat channel. They will still be able to read the messages pertaining the Global Chat, but their messages will not be shown to anyone who is not bonded to that file.
